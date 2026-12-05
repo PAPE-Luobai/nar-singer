@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">NAR Singer</string>
+    <string name="title_activity_main">NAR Singer</string>
+    <string name="package_name">com.narsinger.app</string>
+    <string name="custom_url_scheme">com.narsinger.app</string>
+</resources>

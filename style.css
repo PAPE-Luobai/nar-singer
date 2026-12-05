@@ -119,3 +119,23 @@ body {
 .hidden {
     display: none !important;
 }
+@media (max-width: 600px) {
+    .logo-mic {
+        width: 70vw !important; 
+        max-width: 350px;
+        margin-left: 0 !important;
+        transform: translate(-50%, -46%) !important; 
+    }
+    .logo-text {
+        width: 90vw !important;
+        margin-left: 0 !important; 
+    }
+    .loading-spinner {
+        width: 120px !important;
+        height: 120px !important;
+        border: 8px solid #e0e0e0 !important;
+        border-top: 8px solid #e8e849 !important;
+        margin-left: -60px !important;
+        margin-top: -80px !important;
+    }
+}

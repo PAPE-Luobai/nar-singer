@@ -56,44 +56,39 @@ body {
 }
 
 .logo-mic {
-    width: 750px;
-    max-width: none;
+    width: 70vw;
+    max-width: 300px;
     position: absolute;
     top: 50%;
     left: 50%;
-    transform: translate(-50%, -50%);
+    transform: translate(-50%, -60%);
     z-index: 99999;
-    margin-left: -3px;
-    margin-top: 5px;
-    opacity: 1;
+    margin-left: 0;
+    margin-top: 0;
 }
 
 .loading-spinner {
-    width: 220px;
-    height: 220px;
-    border: 12px solid #e0e0e0;
-    border-top: 12px solid #e8e849;
+    width: 35vw;
+    height: 35vw;
+    max-width: 150px;
+    max-height: 150px;
+    border: 6px solid #e0e0e0;
+    border-top: 6px solid #e8e849;
     border-radius: 50%;
     display: none;
     position: absolute;
     top: 50%;
     left: 50%;
+    margin-left: 0;
+    margin-top: 0;
     z-index: 99999;
-    margin-left: -20px;
-    margin-top: -28px;
     opacity: 0;
     animation: spinAndFade 1s linear infinite forwards;
 }
 
 @keyframes spinAndFade {
-    0% { 
-        opacity: 0; 
-        transform: translate(-50%, -50%) rotate(0deg); 
-    }
-    100% { 
-        opacity: 1; 
-        transform: translate(-50%, -50%) rotate(360deg); 
-    }
+    0% { opacity: 0; transform: translate(-50%, -50%) rotate(0deg); }
+    100% { opacity: 1; transform: translate(-50%, -50%) rotate(360deg); }
 }
 
 @keyframes spin {

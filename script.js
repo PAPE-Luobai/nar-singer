@@ -16,13 +16,17 @@ document.addEventListener('DOMContentLoaded', () => {
         logoContainer.classList.add('show');
     }, 100);
 
-       setTimeout(() => {
+    setTimeout(() => {
         logoMic.style.transition = 'opacity 1s ease';
         logoMic.style.opacity = '0';
         
         setTimeout(() => {
             logoMic.style.display = 'none';
             loadingSpinner.style.display = 'block';
+            loadingText.classList.add('show');
+            
+            let msgIndex = 0;
+            loadingText.innerText = messages[msgIndex];
             
             const msgInterval = setInterval(() => {
                 msgIndex++;
@@ -31,7 +35,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 } else {
                     clearInterval(msgInterval);
                 }
-            }, 666);
+            }, 500);
         }, 1000);
     }, 2000);
 

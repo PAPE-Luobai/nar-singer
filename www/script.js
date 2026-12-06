@@ -51,7 +51,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 }
             }, 666);
         }, 1000);
-    }, 2000);
+    }, 2200);
 
     setTimeout(() => {
         splashScreen.style.opacity = '0';
@@ -67,7 +67,7 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         }, 500);
 
-    }, 4000);
+    }, 4600);
 
     function openAgreement() {
         agreementModal.classList.remove('hidden');
@@ -132,11 +132,32 @@ document.addEventListener('DOMContentLoaded', () => {
         showMainApp();
     });
 
+    const settingsModal = document.getElementById('settings-modal');
+    const aboutModal = document.getElementById('about-modal');
+
     iconSettings.addEventListener('click', () => {
+        settingsModal.classList.remove('hidden');
+    });
+
+    document.getElementById('btn-open-agreement').addEventListener('click', () => {
+        settingsModal.classList.add('hidden');
         openAgreement();
         btnAgree.innerText = '关闭协议';
         btnAgree.disabled = false;
         checkboxAgree.checked = true;
+    });
+
+    document.getElementById('btn-open-about').addEventListener('click', () => {
+        settingsModal.classList.add('hidden');
+        aboutModal.classList.remove('hidden');
+    });
+
+    document.getElementById('btn-close-settings').addEventListener('click', () => {
+        settingsModal.classList.add('hidden');
+    });
+
+    document.getElementById('btn-close-about').addEventListener('click', () => {
+        aboutModal.classList.add('hidden');
     });
 
     const welcome = document.getElementById('welcome');

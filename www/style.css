@@ -1,4 +1,4 @@
-
+﻿
 * {
     margin: 0;
     padding: 0;
@@ -96,7 +96,7 @@ body {
     left: 48.6%;
 
     top: 42%;
-    width: 56%;
+    width: 100%;
     aspect-ratio: 1;
     transform: translate(-50%, -50%);
     border-style: solid;
@@ -406,7 +406,7 @@ body {
 .main-content {
     flex: 1;
     display: flex;
-    padding: 0 16px 104px;
+    padding: 0 16px 132px;
     background-color: transparent;
 }
 
@@ -429,22 +429,22 @@ body {
 
 .fab {
     position: absolute;
-    right: 22px;
-    bottom: 26px;
-    width: 76px;
-    height: 76px;
+    right: 24px;
+    bottom: 38px;
+    width: 78px;
+    height: 78px;
     display: grid;
     place-items: center;
     border: none;
     border-radius: 50%;
     background-color: var(--ui-yellow-strong);
-    color: #ffffff;
-    font-size: 46px;
-    font-weight: 300;
-    line-height: 0;
-    padding-bottom: 6px;
     cursor: pointer;
-    box-shadow: 0 8px 20px rgba(239, 234, 58, .45);
+    box-shadow: 0 10px 24px rgba(239, 234, 58, .48);
+    transition: transform 140ms ease;
+}
+
+.fab svg {
+    display: block;
 }
 
 .fab:active {
@@ -455,3 +455,83 @@ body {
     display: none !important;
 }
 
+
+.settings-panel {
+    gap: 10px;
+}
+
+.settings-item {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    background: #ffffff;
+    color: #333333;
+    font-size: 15px;
+    text-align: left;
+    cursor: pointer;
+}
+
+.settings-item:active {
+    background: #faf7ea;
+}
+
+.settings-close {
+    margin-top: 6px;
+}
+
+.about-panel {
+    align-items: center;
+    text-align: center;
+    gap: 2px;
+    max-height: 86vh;
+    overflow-y: auto;
+}
+
+.about-logo {
+    width: 55%;
+    max-width: 220px;
+    display: block;
+    margin-bottom: 6px;
+}
+
+.about-nar {
+    font-size: 30px;
+    font-weight: 300;
+    letter-spacing: .06em;
+    color: #EFE04C;
+    margin: 0;
+}
+
+.about-singer {
+    font-size: 13px;
+    font-weight: 300;
+    letter-spacing: .32em;
+    margin-right: -.32em;
+    color: #EFE04C;
+}
+
+.about-version {
+    margin-top: 10px;
+    font-size: 13px;
+    color: #8a8a8e;
+    letter-spacing: .08em;
+}
+
+.about-studio {
+    margin-top: 4px;
+    font-size: 13px;
+    color: #333333;
+}
+
+.about-thanks {
+    margin: 14px 4px 18px;
+    font-size: 13px;
+    line-height: 1.7;
+    color: #666666;
+}
+
+.about-thanks a {
+    color: #C9A227;
+    text-decoration: underline;
+}

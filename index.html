@@ -79,7 +79,36 @@
             </div>
         </main>
 
-        <button class="fab" id="btn-new-project" aria-label="新建项目">+</button>
+        <button class="fab" id="btn-new-project" aria-label="新建项目">
+            <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round">
+                <path d="M12 5v14M5 12h14"/>
+            </svg>
+        </button>
+    </div>
+
+    <div id="settings-modal" class="modal hidden">
+        <div class="modal-content settings-panel">
+            <h2>设置</h2>
+            <button class="settings-item" id="btn-open-agreement">用户协议与隐私政策</button>
+            <button class="settings-item" id="btn-open-about">关于我们</button>
+            <button class="btn-primary settings-close" id="btn-close-settings">关闭</button>
+        </div>
+    </div>
+
+    <div id="about-modal" class="modal hidden">
+        <div class="modal-content about-panel">
+            <img class="about-logo" src="assets/pape-narsh.png" alt="PAPE NARSH STUDIO">
+            <h2 class="about-nar">NAR</h2>
+            <p class="about-singer">Singer</p>
+            <p class="about-version">Beta V1.2</p>
+            <p class="about-studio">PAPE NARSH STUDIO&trade; 制作</p>
+            <p class="about-thanks">
+                如果你喜欢 NAR Singer，请在
+                <a href="https://github.com/PAPE-Luobai/nar-singer" target="_blank" rel="noopener">GitHub 仓库</a>
+                里支持一下 PAPE 吧 TwT
+            </p>
+            <button class="btn-primary" id="btn-close-about">关闭</button>
+        </div>
     </div>
 
     <script src="script.js?v=5"></script>

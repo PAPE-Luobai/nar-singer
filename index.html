@@ -59,15 +59,27 @@
 
     <div id="main-app" class="hidden">
         <header class="app-header">
+            <div class="header-brand">
+                <span class="hb-nar">NAR</span>
+                <span class="hb-singer">Singer</span>
+            </div>
             <img src="assets/icon-settings.svg" alt="Settings" class="icon-settings" id="icon-settings">
         </header>
+
+        <div class="welcome" id="welcome">
+            <p class="welcome-en">Welcome To NAR Singer!</p>
+            <p class="welcome-cn">欢迎来到NAR Singer!</p>
+        </div>
+
+        <h2 class="section-title">最近项目</h2>
+
         <main class="main-content" id="main-content">
-            <div class="brand-block">
-                <img class="brand-nar" src="assets/logo-nar.svg" alt="NAR Singer">
-                <div class="brand-sub">Singer</div>
+            <div class="empty-card" id="empty-card">
+                <span>去创建你的第一个项目吧！</span>
             </div>
-            <p class="dev-notice">正在开发中，敬请谅解</p>
         </main>
+
+        <button class="fab" id="btn-new-project" aria-label="新建项目">+</button>
     </div>
 
     <script src="script.js?v=5"></script>

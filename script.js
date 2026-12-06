@@ -51,7 +51,7 @@
                 }
             }, 666);
         }, 220);
-    }, 3150);
+    }, 2100);
 
     setTimeout(() => {
         splashScreen.style.opacity = '0';
@@ -67,7 +67,7 @@
             }
         }, 500);
 
-    }, 4600);
+    }, 3600);
 
     function openAgreement() {
         agreementModal.classList.remove('hidden');
@@ -245,5 +245,6 @@
         showEggToast(isIce ? '冰冰冰！' : pickEgg());
     });
 });
+
 
 

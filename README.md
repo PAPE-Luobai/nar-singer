@@ -113,6 +113,14 @@ Beta V1 -> V2 -> V3 -> V4 -> Alpha(V5) -> V6 -> RC -> Release
 - 开发：PAPE
 - 特别鸣谢：克雷符、柳芷研
 
+## 许可证
+
+本项目基于 [MIT License](LICENSE) 开源。
+
+Copyright (c) 2026 PAPE NARSH STUDIO
+
+> MIT 仅授权代码本身，不包含 `NAR Singer`、`PAPE NARSH STUDIO™` 等名称与标识的使用权。
+
 ## 声明
 
-本仓库为内测阶段的开发仓库，当前发布版本为内测版，请勿对外分发。项目暂未附带开源许可证。
+本仓库为内测阶段的开发仓库，当前发布版本为内测版，请勿对外分发。

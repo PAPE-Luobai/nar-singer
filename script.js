@@ -1,4 +1,4 @@
-document.addEventListener('DOMContentLoaded', () => {
+﻿document.addEventListener('DOMContentLoaded', () => {
     const logoContainer = document.getElementById('logo-container');
     const logoCanvas = document.getElementById('logo-canvas');
     const logoMic = document.getElementById('logo-mic');
@@ -50,8 +50,8 @@ document.addEventListener('DOMContentLoaded', () => {
                     clearInterval(msgInterval);
                 }
             }, 666);
-        }, 1000);
-    }, 2200);
+        }, 220);
+    }, 3150);
 
     setTimeout(() => {
         splashScreen.style.opacity = '0';
@@ -245,4 +245,5 @@ document.addEventListener('DOMContentLoaded', () => {
         showEggToast(isIce ? '冰冰冰！' : pickEgg());
     });
 });
+
 

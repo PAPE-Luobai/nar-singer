@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>NAR Singer</title>
+    <link rel="stylesheet" href="style.css?v=5">
+</head>
+<body>
+
+    <div id="splash-screen">
+        <div class="logo-container" id="logo-container">
+            <div class="logo-canvas" id="logo-canvas">
+                <img src="assets/logo-text.svg" alt="NAR" class="logo-text" id="logo-text">
+                <img src="assets/logo-mic.svg" alt="" class="logo-mic" id="logo-mic">
+            </div>
+            <div class="loading-spinner" id="loading-spinner"></div>
+        </div>
+        <div class="loading-text" id="loading-text"></div>
+    </div>
+
+    <div id="agreement-modal" class="modal hidden">
+        <div class="modal-content">
+            <h2 id="agreement-title">用户协议与隐私政策</h2>
+            <div class="agreement-scroll" id="agreement-scroll">
+                <div class="agreement-text" id="agreement-text">
+                    <p>欢迎使用 NAR Singer！</p>
+                    <p>请您仔细阅读以下条款。NAR Singer 是一款专注于本地音频处理与 K 歌体验的应用。我们将严格保护您的隐私，所有录音数据均在您的设备端完成处理，绝不会未经授权上传至任何服务器。</p>
+                    <p>1. 本地处理：所有伴奏导入、人声录制、混音处理均在本机运行。</p>
+                    <p>2. 数据安全：我们不会收集您的个人身份信息，音频文件仅保存在您指定的本地目录。</p>
+                    <p>3. 使用规范：请勿使用本应用制作违法违规内容，用户需自行承担因录音产生的版权责任。</p>
+                    <p>4. 免责声明：因设备性能或误操作导致的数据丢失，开发者不承担相关责任，请定期备份重要音频。</p>
+                    <p style="margin-top: 20px;">您可以在设置 → 用户协议中再次看到该用户协议哦！</p>
+                    <p style="color: #999; font-size: 12px;">Tips：点击空白区域有彩蛋哦</p>
+                    <div class="agreement-credit">
+                        <p>开发人员：PAPE</p>
+                        <p>特别鸣谢：克雷符</p>
+                    </div>
+                    <div class="agreement-tail" aria-hidden="true"></div>
+                    <div id="agreement-end" aria-hidden="true"></div>
+                </div>
+            </div>
+            <div class="scroll-btn-container">
+                <button id="btn-scroll-bottom" class="btn-scroll">⬇ 翻到最底部</button>
+            </div>
+            <div class="agreement-checkbox">
+                <label id="label-agree">
+                    <input type="checkbox" id="checkbox-agree" disabled>
+                    <span>我已阅读并同意《用户协议》</span>
+                </label>
+            </div>
+            <div class="modal-buttons">
+                <button id="btn-agree" class="btn-primary" disabled>同意并继续</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="egg-toast" class="egg-toast" role="status" aria-live="polite"></div>
+
+    <div id="main-app" class="hidden">
+        <header class="app-header">
+            <img src="assets/icon-settings.svg" alt="Settings" class="icon-settings" id="icon-settings">
+        </header>
+        <main class="main-content" id="main-content">
+            <div class="brand-block">
+                <img class="brand-nar" src="assets/logo-nar.svg" alt="NAR Singer">
+                <div class="brand-sub">Singer</div>
+            </div>
+            <p class="dev-notice">正在开发中，敬请谅解</p>
+        </main>
+    </div>
+
+    <script src="script.js?v=5"></script>
+</body>
+</html>

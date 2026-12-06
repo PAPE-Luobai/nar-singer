@@ -237,7 +237,7 @@ body {
 
 .float-emoji {
     position: fixed;
-    font-size: 22px;
+    font-size: 38px;
     line-height: 1;
     pointer-events: none;
     z-index: 61;
@@ -581,3 +581,4 @@ body {
         margin-right: auto;
     }
 }
+

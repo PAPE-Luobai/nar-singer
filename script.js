@@ -176,13 +176,8 @@
     btnNewProject.addEventListener('click', projectPlaceholder);
 
     const AGREEMENT_EGGS = [
-        'NAR——Singer!!',
-        'PAPE NARSH STUDIO!',
-        '被你发现了TwT',
-        'Ouch！',
-        '可恶！居然点我！',
-        '你知道吗？你不知道哦！',
-        '再看把你吃了'
+        'NAR————Singer',
+        'PAPE NARSH STUDIO'
     ];
 
     const EGG_EMOJIS = ['😀', '😂', '😅', '😑', '😥', '😭', '😡', '🧊', '❤', '💙'];
@@ -245,6 +240,7 @@
         showEggToast(isIce ? '冰冰冰！' : pickEgg());
     });
 });
+
 
 
 

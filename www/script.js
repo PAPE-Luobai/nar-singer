@@ -139,9 +139,20 @@ document.addEventListener('DOMContentLoaded', () => {
         checkboxAgree.checked = true;
     });
 
-    mainContent.addEventListener('click', () => {
+    const welcome = document.getElementById('welcome');
+    const emptyCard = document.getElementById('empty-card');
+    const btnNewProject = document.getElementById('btn-new-project');
+
+    welcome.addEventListener('click', () => {
         alert('🎉 恭喜你发现了彩蛋！NAR Singer 正在努力开发中，敬请期待。');
     });
+
+    const projectPlaceholder = () => {
+        alert('项目功能将在 V1.3 内测版上线，敬请期待。');
+    };
+
+    emptyCard.addEventListener('click', projectPlaceholder);
+    btnNewProject.addEventListener('click', projectPlaceholder);
 
     const AGREEMENT_EGGS = [
         'NAR——Singer!!',

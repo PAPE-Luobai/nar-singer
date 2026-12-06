@@ -1,4 +1,4 @@
-﻿document.addEventListener('DOMContentLoaded', () => {
+document.addEventListener('DOMContentLoaded', () => {
     const logoContainer = document.getElementById('logo-container');
     const logoCanvas = document.getElementById('logo-canvas');
     const logoMic = document.getElementById('logo-mic');
@@ -175,9 +175,9 @@
     emptyCard.addEventListener('click', projectPlaceholder);
     btnNewProject.addEventListener('click', projectPlaceholder);
 
-    const AGREEMENT_EGGS = [
-        'NAR————Singer',
-        'PAPE NARSH STUDIO'
+    const EGG_ITEMS = [
+        { text: 'NAR————Singer', icon: 'assets/logo-nar.svg' },
+        { text: 'PAPE NARSH STUDIO', icon: 'assets/pape-narsh.png' }
     ];
 
     const EGG_EMOJIS = ['😀', '😂', '😅', '😑', '😥', '😭', '😡', '🧊', '❤', '💙'];
@@ -204,14 +204,24 @@
         });
     }
 
-    function pickEgg() {
-        if (AGREEMENT_EGGS.length <= 1) return AGREEMENT_EGGS[0];
+    function spawnEggIcon(x, y, src) {
+        const img = document.createElement('img');
+        img.className = 'float-icon';
+        img.src = src;
+        img.alt = '';
+        img.style.left = x + 'px';
+        img.style.top = y + 'px';
+        document.body.appendChild(img);
+        setTimeout(() => img.remove(), 1200);
+    }
+
+    function pickItem() {
         let i = lastEggIndex;
         while (i === lastEggIndex) {
-            i = Math.floor(Math.random() * AGREEMENT_EGGS.length);
+            i = Math.floor(Math.random() * EGG_ITEMS.length);
         }
         lastEggIndex = i;
-        return AGREEMENT_EGGS[i];
+        return EGG_ITEMS[i];
     }
 
     function showEggToast(text) {
@@ -236,10 +246,17 @@
         const x = e.clientX || window.innerWidth / 2;
         const y = e.clientY || window.innerHeight / 2;
 
-        spawnEggEmoji(x, y, isIce ? ['🧊', '🧊', '🧊'] : pickEmojis(2));
-        showEggToast(isIce ? '冰冰冰！' : pickEgg());
+        if (isIce) {
+            spawnEggEmoji(x, y, ['🧊', '🧊', '🧊']);
+            showEggToast('冰冰冰！');
+        } else {
+            const item = pickItem();
+            spawnEggIcon(x, y, item.icon);
+            showEggToast(item.text);
+        }
     });
 });
+
 
 
 

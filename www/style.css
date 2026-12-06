@@ -582,3 +582,20 @@ body {
     }
 }
 
+
+.float-icon {
+    position: fixed;
+    width: 72px;
+    height: 72px;
+    object-fit: contain;
+    pointer-events: none;
+    z-index: 61;
+    transform: translate(-50%, -50%);
+    animation: floatUpIcon 1.15s cubic-bezier(.2, .7, .3, 1) forwards;
+}
+
+@keyframes floatUpIcon {
+    0%   { opacity: 0; transform: translate(-50%, -50%) scale(.7); }
+    18%  { opacity: 1; }
+    100% { opacity: 0; transform: translate(-50%, -160%) scale(1.05); }
+}
